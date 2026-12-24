@@ -1,4 +1,4 @@
-# ClipDeck! 2.0
+# ClipDeck
 
 Find Twitch clips, organize footage and turn a moment into a vertical video in Shorts Studio.
 
@@ -10,10 +10,18 @@ Select one Windows x64 package under **Assets**. No GitHub account or invitation
 
 | Package | How to start |
 | --- | --- |
-| **Windows installer (.msi)** | Quit ClipDeck! from the tray. Run the installer, then open ClipDeck! 2.0 from Start. |
+| **Windows installer (.msi)** | Quit ClipDeck! from the tray. Run the installer, then open **ClipDeck** from Start. |
 | **Portable (.zip)** | Extract the entire ZIP into a folder you can write to. Open **ClipDeck!.exe** and keep the App folder and version.txt beside it. |
 
 The two **Source code** archives added automatically by GitHub contain the repository documentation. Choose one of the two ClipDeck Windows files to get the app.
+
+## Pin ClipDeck to the Windows taskbar
+
+Starting with 2.0.1, the default app window uses Microsoft WebView2. The installer creates a **ClipDeck** shortcut in Start. If you use the portable edition, open **Settings → Add ClipDeck to Start** first and keep the extracted folder in place.
+
+Press the Windows key, search for **ClipDeck**, right-click the result and choose **Pin to taskbar**. If you have a previous browser pin, you can unpin it separately. The version is in Settings.
+
+To switch back to a browser window, change **Settings → App window** and reopen ClipDeck. External links have a separate setting.
 
 ## Updates
 
